@@ -1,0 +1,5 @@
+Tokenizador,Recall (%),Tempo_Index (s),Tempo_Busca (s),Tempo_Total (s)
+2gram,99.7851,0.783,265.9,266.683
+3gram,99.8567,0.828,59.866,60.694
+4gram,99.7544,1.073,17.247,18.321
+word,99.9591,0.737,5.805,6.542

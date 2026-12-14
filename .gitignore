@@ -1,0 +1,16 @@
+cat << 'EOF' > .gitignore
+# Ambiente virtual e cache Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Ignora bases pesadas em data/, mantendo apenas as amostras leves
+data/*
+!data/sample_A.csv
+!data/sample_B.csv
+
+# Ignora índice serializado e temporários na pasta results/ da raiz
+/results/*.pkl
+/results/tmp_*
+EOF
+
